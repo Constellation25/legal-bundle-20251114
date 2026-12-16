@@ -1,0 +1,11 @@
+{
+  "node": "legal-bundle-20251114",
+  "repo": "Constellation25/legal-bundle-20251114",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/legal-bundle-20251114_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 5,
+  "ts": "2026-12-16T12:58:17Z"
+}
